@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BigQuery Release Notes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <h1>BigQuery Updates</h1>
+                <p>Stay up to date with the latest release notes.</p>
+            </div>
+            <button id="refresh-btn" class="btn-primary">
+                <svg class="spinner" id="refresh-spinner" viewBox="0 0 50 50" style="display:none;">
+                  <circle class="path" cx="25" cy="25" r="20" fill="none" stroke-width="5"></circle>
+                </svg>
+                <span id="refresh-text">Refresh Feed</span>
+            </button>
+        </header>
+        
+        <main>
+            <div id="error-message" class="error-banner" style="display:none;"></div>
+            <div id="loading-state" class="loading-container">
+                <div class="loader"></div>
+                <p>Fetching the latest notes...</p>
+            </div>
+            <div id="notes-container" class="notes-grid"></div>
+        </main>
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+</html>
